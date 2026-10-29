@@ -1,0 +1,7 @@
+backend/app/ml/data/raw/
+backend/app/ml/data/processed/
+backend/app/ml/artifacts/*.joblib
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/

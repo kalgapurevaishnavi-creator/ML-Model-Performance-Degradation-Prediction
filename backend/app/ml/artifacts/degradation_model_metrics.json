@@ -1,0 +1,16 @@
+{
+    "accuracy": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "train_rows": 4,
+    "test_rows": 1,
+    "feature_columns": [
+        "previous_f1",
+        "previous_accuracy",
+        "previous_recall",
+        "previous_roc_auc",
+        "previous_f1_change"
+    ],
+    "warning": "Prototype only: very small dataset. Metrics are not reliable for judging real-world degradation prediction."
+}
