@@ -1,0 +1,15 @@
+{
+    "normal_performance": {
+        "baseline_f1": 0.7307,
+        "current_f1": 0.7,
+        "relative_drop_percent": 4.2,
+        "status": "NO DEGRADATION"
+    },
+    "degraded_performance": {
+        "baseline_f1": 0.7307,
+        "current_f1": 0.6,
+        "relative_drop_percent": 17.89,
+        "status": "DEGRADATION DETECTED"
+    },
+    "generated_at": "2026-10-31T16:29:46"
+}

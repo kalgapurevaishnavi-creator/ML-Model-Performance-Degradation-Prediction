@@ -1,0 +1,83 @@
+{
+    "reference_period": "2015-07 to 2016-12",
+    "current_period": "2017-01 to 2017-08",
+    "reference_rows": 78703,
+    "current_rows": 40687,
+    "features_tested": 12,
+    "features_with_drift": 11,
+    "features_without_drift": 1,
+    "results": [
+        {
+            "feature": "adr",
+            "ks_statistic": 0.1837,
+            "p_value": 0.0,
+            "drift_detected": true
+        },
+        {
+            "feature": "total_of_special_requests",
+            "ks_statistic": 0.0964,
+            "p_value": 0.0,
+            "drift_detected": true
+        },
+        {
+            "feature": "previous_cancellations",
+            "ks_statistic": 0.072,
+            "p_value": 0.0,
+            "drift_detected": true
+        },
+        {
+            "feature": "lead_time",
+            "ks_statistic": 0.0638,
+            "p_value": 0.0,
+            "drift_detected": true
+        },
+        {
+            "feature": "stays_in_week_nights",
+            "ks_statistic": 0.0583,
+            "p_value": 0.0,
+            "drift_detected": true
+        },
+        {
+            "feature": "days_in_waiting_list",
+            "ks_statistic": 0.0395,
+            "p_value": 0.0,
+            "drift_detected": true
+        },
+        {
+            "feature": "stays_in_weekend_nights",
+            "ks_statistic": 0.0313,
+            "p_value": 0.0,
+            "drift_detected": true
+        },
+        {
+            "feature": "children",
+            "ks_statistic": 0.0232,
+            "p_value": 0.0,
+            "drift_detected": true
+        },
+        {
+            "feature": "adults",
+            "ks_statistic": 0.0192,
+            "p_value": 0.0,
+            "drift_detected": true
+        },
+        {
+            "feature": "required_car_parking_spaces",
+            "ks_statistic": 0.012,
+            "p_value": 0.0009,
+            "drift_detected": true
+        },
+        {
+            "feature": "booking_changes",
+            "ks_statistic": 0.0119,
+            "p_value": 0.000993,
+            "drift_detected": true
+        },
+        {
+            "feature": "babies",
+            "ks_statistic": 0.002,
+            "p_value": 0.999883,
+            "drift_detected": false
+        }
+    ]
+}
