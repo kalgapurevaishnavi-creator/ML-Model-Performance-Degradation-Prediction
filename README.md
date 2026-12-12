@@ -1,42 +1,64 @@
 # Real-Time ML Model Performance Degradation Prediction
 
 ## Project Overview
-This project monitors machine learning model performance and predicts potential performance degradation using historical evaluation metrics.
+
+This project monitors machine learning model performance over time and predicts potential performance degradation using historical evaluation metrics.
+
+It provides a FastAPI backend and a React-based frontend dashboard for monitoring model health, performance, and data drift.
 
 ## Objectives
-- Track model performance across time windows.
-- Analyze changes in accuracy, precision, recall, F1-score, and ROC-AUC.
-- Predict potential model degradation.
-- Expose monitoring results through a FastAPI REST API.
+
+- Monitor model performance across different time windows.
+- Track Accuracy, Precision, Recall, F1-score, and ROC-AUC.
+- Detect potential data drift.
+- Predict potential model performance degradation.
+- Display monitoring results through a web dashboard and REST API.
 
 ## Tech Stack
+
 - Python
 - Pandas and NumPy
 - Scikit-learn
 - FastAPI
+- React.js
+- Vite
+- JavaScript
+- Recharts
 - Pytest
 - Git
 
 ## Key Features
-- Data analysis and preprocessing
-- Baseline model evaluation
+
+- Data understanding and preprocessing
+- Exploratory Data Analysis (EDA)
+- Baseline model training and evaluation
+- Historical performance monitoring
+- Data drift analysis
 - Degradation dataset and label generation
-- Degradation prediction model
+- Degradation prediction
+- Model health monitoring
 - Feature importance analysis
-- REST API endpoints
-- Automated tests
+- REST API integration
+- Automated testing
+- Interactive monitoring dashboard
 
 ## API Endpoints
 
 | Method | Endpoint | Purpose |
 |---|---|---|
 | GET | `/` | API information |
-| GET | `/health` | Health check |
+| GET | `/health` | Backend health check |
 | GET | `/api/v1/status` | API status |
-| GET | `/api/v1/degradation/metrics` | Model metrics |
-| GET | `/api/v1/degradation/predict` | Predict potential degradation |
+| GET | `/api/v1/health/` | Model health |
+| GET | `/api/v1/monitoring/` | Performance history |
+| GET | `/api/v1/drift/` | Data drift report |
+| GET | `/api/v1/degradation/metrics` | Degradation model metrics |
+| GET | `/api/v1/degradation/predict` | Degradation prediction |
+| GET | `/api/v1/models/` | Model evaluation metrics |
+| GET | `/api/v1/predictions/` | Prediction result |
 
-## Run the API
+## Run the Backend
+
 From the project root, activate your Python environment and run:
 
 ```powershell

@@ -22,3 +22,7 @@ frontend/dist/
 
 # Logs
 *.log
+
+
+
+node_modules/
